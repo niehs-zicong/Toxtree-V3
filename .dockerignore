@@ -1,0 +1,60 @@
+# Ignore Git-related files and directories
+.git
+.gitignore
+
+# Ignore IDE-specific files (PyCharm, VSCode, etc.)
+.idea/
+.vscode/
+*.iml
+
+# Ignore Python virtual environments
+venv/
+.venv/
+
+# Ignore Python build/distribution artifacts
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Ignore R-specific files
+.Rproj.user/
+.Rdata
+.Rhistory
+
+# Ignore Node.js related files if any (common in web projects)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Ignore documentation source files that aren't needed in the final image
+# (You might want to keep the final PDFs in the image if they are part of the app)
+doc/
+
+# Ignore local output or temporary files
+test/
+tmp/
+temp/
+
+*.log
+
+# Ignore archives or installers that are not part of the runtime
+*.zip
+*.tar.gz
+
+# --- Specific to your project ---
+
+# If Toxtree.zip is just an installer or archive, ignore it
+Toxtree.zip
+
+# If these are source code for Java/R and not needed in the final container
+# (e.g., if you only copy the JARs or compiled scripts)
+# src/  <-- BE CAREFUL with this one if you copy anything from src!
+# lib/  <-- Only if lib/javacpl.exe is not used in the container
+
+
+# Important: NEVER ignore files that are actually used in your Dockerfile's COPY commands
+# For example, if your Dockerfile copies 'Toxtree/' or 'requirements.txt',
+# you should NOT list those here.

@@ -1,0 +1,4 @@
+"cas","name","smiles",ALERTSCounter,Alert for Acyl Transfer agent identified.,Alert for Michael Acceptor identified.,Alert for SN1 Identified.,Alert for SN2 identified.,Alert for Schiff base formation  identified.,CRAMERFLAGS,No DNA binding alerts identified.,cdk:Title,SMILES
+26148-68-5,2-Amino-alpha-carboline,Nc1ccc2c(n1)[nH]c1ccccc12,2.0000e+00,NO,YES,YES,NO,NO,,NO,,
+107-29-9,Acetaldehyde oxime,CC=NO,0.0000e+00,NO,NO,NO,NO,NO,,YES,,
+60-35-5,Acetamide,CC(N)=O,0.0000e+00,NO,NO,NO,NO,NO,,YES,,
